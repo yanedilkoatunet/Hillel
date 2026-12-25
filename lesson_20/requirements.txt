@@ -1,3 +1,4 @@
 pytest
 SQLAlchemy
 psycopg[binary]
+allure-pytest
