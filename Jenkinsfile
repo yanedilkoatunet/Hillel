@@ -45,24 +45,6 @@ pipeline {
                 testResults: 'lesson_20/reports/junit.xml',
                 allowEmptyResults: true
             )
-
-            mail(
-                to: 'InsertYour@Mail.Here',
-                subject: "Jenkins Build #${env.BUILD_NUMBER} - ${currentBuild.currentResult}",
-                body: """
-Python test execution completed.
-
-Project: ${env.JOB_NAME}
-Build: ${env.BUILD_NUMBER}
-Status: ${currentBuild.currentResult}
-
-Test Results:
-${env.BUILD_URL}testReport/
-
-Build Details:
-${env.BUILD_URL}
-"""
-            )
         }
     }
 }
